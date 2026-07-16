@@ -18,4 +18,4 @@ jobs:
         run: pip install requests beautifulsoup4 lxml
       - name: Run script
         run: python send_report.py
-(注意：GitHub Actions 的 cron 是 UTC 時間，所以 0 0 對應台灣時間 08:00。)
+
