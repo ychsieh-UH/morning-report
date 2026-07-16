@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 # 請填入您的資訊
 TELEGRAM_TOKEN = "8753014955:AAGnXEsrQ4iYaSzo9cLq21mEFTqFGiBsaeU"
 CHAT_ID = "8786869493"
-WEATHER_API_KEY = "4852e3d2e4e6db68927bb85681bfed27" # 
+WEATHER_API_KEY = "4852e3d2e4e6db68927bb85681bfed27"
 
 def get_location():
     """透過 IP 判定所在地"""
